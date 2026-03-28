@@ -1,0 +1,70 @@
+{
+  "uuid": "539a0eac-fe22-4153-a9f9-6f28fc73f291",
+  "starterPrompted": true,
+  "starterLocked": false,
+  "starterSelected": true,
+  "starterUUID": "180f92fe-69a2-4afe-b3b2-828a0d81e75c",
+  "keyItems": [],
+  "battleTheme": "cobblemon:battle.pvp.default",
+  "extraData": {},
+  "advancementData": {
+    "totalCaptureCount": 13,
+    "totalEggsCollected": 0,
+    "totalEggsHatched": 0,
+    "totalEvolvedCount": 1,
+    "totalBattleVictoryCount": 19,
+    "totalPvPBattleVictoryCount": 0,
+    "totalPvWBattleVictoryCount": 17,
+    "totalPvNBattleVictoryCount": 2,
+    "totalShinyCaptureCount": 1,
+    "totalTradedCount": 0,
+    "totalTypeCaptureCounts": {
+      "grass": 5,
+      "dragon": 5,
+      "normal": 2,
+      "water": 6,
+      "dark": 1,
+      "fighting": 1
+    },
+    "totalDefeatedCounts": {
+      "cobblemon:gimmighoul": 2,
+      "cobblemon:gible": 1,
+      "cobblemon:capsakid": 1,
+      "cobblemon:scorbunny": 1
+    },
+    "aspectsCollected": {
+      "cobblemon:applin": [
+        "female",
+        "male"
+      ],
+      "cobblemon:braixen": [
+        "male"
+      ],
+      "cobblemon:teddiursa": [
+        "male"
+      ],
+      "cobblemon:arrokuda": [
+        "female"
+      ],
+      "cobblemon:lotad": [
+        "shiny",
+        "male"
+      ],
+      "cobblemon:scraggy": [
+        "male"
+      ],
+      "cobblemon:basculin": [
+        "female",
+        "bluestriped",
+        "male",
+        "whitestriped"
+      ],
+      "cobblemon:quaxly": [
+        "female"
+      ],
+      "cobblemon:cyclizar": [
+        "male"
+      ]
+    }
+  }
+}

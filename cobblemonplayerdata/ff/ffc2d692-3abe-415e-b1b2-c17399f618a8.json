@@ -1,0 +1,65 @@
+{
+  "uuid": "ffc2d692-3abe-415e-b1b2-c17399f618a8",
+  "starterPrompted": true,
+  "starterLocked": false,
+  "starterSelected": true,
+  "starterUUID": "e3befd5a-049e-472b-889b-d7d12fdc3769",
+  "keyItems": [],
+  "battleTheme": "cobblemon:battle.pvp.default",
+  "extraData": {},
+  "advancementData": {
+    "totalCaptureCount": 6,
+    "totalEggsCollected": 0,
+    "totalEggsHatched": 0,
+    "totalEvolvedCount": 1,
+    "totalBattleVictoryCount": 19,
+    "totalPvPBattleVictoryCount": 0,
+    "totalPvWBattleVictoryCount": 17,
+    "totalPvNBattleVictoryCount": 2,
+    "totalShinyCaptureCount": 1,
+    "totalTradedCount": 0,
+    "totalTypeCaptureCounts": {
+      "normal": 3,
+      "electric": 1,
+      "water": 1,
+      "dragon": 1
+    },
+    "totalDefeatedCounts": {
+      "cobblemon:glameow": 1,
+      "cobblemon:pidgey": 1,
+      "cobblemon:happiny": 1,
+      "cobblemon:burmy": 1,
+      "cobblemon:silcoon": 1,
+      "cobblemon:gimmighoul": 2,
+      "cobblemon:ledyba": 3,
+      "cobblemon:patrat": 1,
+      "cobblemon:roggenrola": 1
+    },
+    "aspectsCollected": {
+      "cobblemon:buneary": [
+        "female"
+      ],
+      "cobblemon:voltorb": [
+        "genderless"
+      ],
+      "cobblemon:eevee": [
+        "male"
+      ],
+      "cobblemon:glameow": [
+        "shiny",
+        "female"
+      ],
+      "cobblemon:magikarp": [
+        "female",
+        "magikarp-jump-standard",
+        "gyarados-eye-color-purple"
+      ],
+      "cobblemon:charmeleon": [
+        "male"
+      ],
+      "cobblemon:druddigon": [
+        "male"
+      ]
+    }
+  }
+}
